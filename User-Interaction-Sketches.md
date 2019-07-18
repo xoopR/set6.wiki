@@ -129,3 +129,40 @@ Interval$new(1,5,type="[]")$inf() == 1
 Interval$new(1,5,type="(]")$min() == 1 + 1.1e-15
 Interval$new(1,5,type="(]")$inf() == 1
 ````
+
+***
+#### Use Case: SetFamily
+***
+**Brief:** Construct a family of sets as an R6 list of sets
+
+**Basic flow:**
+  1. Construct two or more sets (or tuples or intervals)
+  2. Construct a SetFamily
+
+**Pseudo-code:**
+````R
+x <- Set$new(1,2,3)
+y <- Set$new(4,5,6)
+SetFamily$new(list(x, y))
+SetFamily$new(list(Set$new(1),Set$new(2)))
+````
+
+***
+#### Use Case: Comparing Sets
+***
+**Brief:** Construct sets and compare them, i.e. subsetting
+
+**Basic flow:**
+  1. Construct two or more sets (or tuples or intervals)
+  2. Compare as subsets
+
+**Pseudo-code:**
+````R
+x <- Set$new(1,2,3,4,5,6)
+y <- Set$new(4,5,6)
+z <- x
+x$isSubsetOf(y) == y <= x # TRUE
+x$isSubsetOf(y, proper = TRUE) == y < x # TRUE
+x$isSubsetOf(z) == z <= x # TRUE
+x$isSubsetOf(z, proper = TRUE) == z < x # FALSE
+````
