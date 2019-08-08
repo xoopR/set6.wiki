@@ -1,3 +1,9 @@
+1. [Classes and Methods](#classes-and-methods)
+1. [S3 Generics and Methods](#s3-methods)
+1. [Assertions](#assertions)
+
+We use `X -> Y` to denote that class `X` inherits from class `Y`, we therefore only include methods and variables from the parent-class (super) unless the child-class (sub) overloads this.
+
 **NOTE:** This package is very much in development. The entire API is considered experimental. The list below reflects the **current state** of the package not the future **desired state**. 
 
 # Classes and Methods
@@ -84,7 +90,7 @@
 *Abstract class. All methods and variables inherited without overloading from set.* <br><br>
 Classes inheriting from `SpecialSet`: `Empty, Naturals, PosNaturals, Integers, PosIntegers, NegIntegers, Rationals, PosRationals, NegRationals, Reals, PosReals, NegReals, ExtendedReals, Complex`
 
-# S3 Generics and Methods
+# S3 Methods
 
 * union.SetInterval(..., dim = 1) (`+.SetInterval`) - Union of two or more `SetInterval`s
 * complement.SetInterval(x, y = NULL) (`-.SetInterval`) - If `y = NULL` then complement of `x` in a given universe, otherwise elements of `x` not found in `y`
@@ -92,12 +98,12 @@ Classes inheriting from `SpecialSet`: `Empty, Naturals, PosNaturals, Integers, P
 * power.SetInterval(x, power) (`^.SetInterval`) - Raise dimension of `SetInterval`
 * product.SetInterval(...) (`*.SetInterval`) - Cartesian product of two or more `SetInterval`s
 
-# Assertions (assert/check/test)
+# Assertions
 
-* assertSetInterval
-* assertSet
-* assertTuple
-* assertFuzzySet
-* assertInterval
-* assertBoundedAbove
-* assertBoundedBelow
+* assert/check/testSetInterval
+* assert/check/testSet
+* assert/check/testTuple
+* assert/check/testFuzzySet
+* assert/check/testInterval
+* assert/check/testBoundedAbove
+* assert/check/testBoundedBelow
