@@ -2,7 +2,7 @@
 
 # Classes and Methods
 
-## SetInterval
+## `SetInterval`
 
 ### Public Methods
 * type() - Getter .type
@@ -26,7 +26,15 @@
 * .dimension - Dimension
 * .setSymbol - ASCII representation
 
-## Set
+## `Interval -> SetInterval`
+
+### Public Methods
+* as.numeric() - If interval is of `class` 'integer' then converts to a numeric vector (error if infinite)
+* length() - If `class` 'numeric' or bounds are non-finite returns `Inf` otherwise length of vector after coercion
+* range() - `sup - inf`
+* equals(x) - `x == self` iff both have same `sup, inf, class`
+
+## `Set -> SetInterval`
 
 ### Public Methods
 * length() - Length of set (count of elements)
@@ -46,3 +54,35 @@
 
 ### S3 Generics and Methods
 * as.Set - `as.Set.list`, `as.Set.matrix`
+
+## `Tuple -> Set`
+
+### Public Methods
+* equals(x) - `x == self` if elements of both are identical and in same order
+
+### Private Variables
+* .type - "()"
+
+## `FuzzySet -> Set`
+
+### Public Methods
+* members() - Getter `.members`
+* isEmpty() - True iff `length(members())==0`
+* alphaCut(alpha, strong = FALSE) - Returns all elements with membership degree greater than `alpha`, greater than or equal to iff `!strong`
+* support() - Returns elements with a positive membership
+* core() - Returns elements with unit membership
+* inclusion(x) - Returns the inclusion degree (Not, Partially, Fully Included) of a given element `x`
+* equals(x) - `x == self` iff the same element-membership pairs are in both
+* complement(x) - Sets `.members <- 1 - .members`
+
+### Private Variables
+* .type - "{}"
+* .members - Ordered membership degree for each element
+
+
+
+
+## `SpecialSet -> Set`
+
+*Abstract class. All methods and variables inherited without overloading from set.*
+
