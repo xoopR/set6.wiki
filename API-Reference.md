@@ -81,6 +81,13 @@
 
 ## `SpecialSet -> Set`
 
-*Abstract class. All methods and variables inherited without overloading from set.*
+*Abstract class. All methods and variables inherited without overloading from set.* <br><br>
 Classes inheriting from `SpecialSet`: `Empty, Naturals, PosNaturals, Integers, PosIntegers, NegIntegers, Rationals, PosRationals, NegRationals, Reals, PosReals, NegReals, ExtendedReals, Complex`
 
+# S3 Generics and Methods
+
+* union.SetInterval(..., dim = 1) (`+.SetInterval`) - Union of two or more `SetInterval`s
+* complement.SetInterval(x, y = NULL) (`-.SetInterval`) - If `y = NULL` then complement of `x` in a given universe, otherwise elements of `x` not found in `y`
+* complement.Set(x, y = NULL) (`-.Set`)
+* power.SetInterval(x, power) (`^.SetInterval`) - Raise dimension of `SetInterval`
+* product.SetInterval(...) (`*.SetInterval`) - Cartesian product of two or more `SetInterval`s
