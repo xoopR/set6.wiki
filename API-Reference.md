@@ -91,3 +91,13 @@ Classes inheriting from `SpecialSet`: `Empty, Naturals, PosNaturals, Integers, P
 * complement.Set(x, y = NULL) (`-.Set`)
 * power.SetInterval(x, power) (`^.SetInterval`) - Raise dimension of `SetInterval`
 * product.SetInterval(...) (`*.SetInterval`) - Cartesian product of two or more `SetInterval`s
+
+# Assertions (assert/check/test)
+
+* assertSetInterval
+* assertSet
+* assertTuple
+* assertFuzzySet
+* assertInterval
+* assertBoundedAbove
+* assertBoundedBelow
