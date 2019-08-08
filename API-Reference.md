@@ -79,10 +79,8 @@
 * .type - "{}"
 * .members - Ordered membership degree for each element
 
-
-
-
 ## `SpecialSet -> Set`
 
 *Abstract class. All methods and variables inherited without overloading from set.*
+Classes inheriting from `SpecialSet`: `Empty, Naturals, PosNaturals, Integers, PosIntegers, NegIntegers, Rationals, PosRationals, NegRationals, Reals, PosReals, NegReals, ExtendedReals, Complex`
 
