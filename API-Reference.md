@@ -1,5 +1,5 @@
 1. [Classes and Methods](#classes-and-methods)
-1. [S3 Generics and Methods](#s3-methods)
+1. [S3 Methods](#s3-methods)
 1. [Assertions](#assertions)
 
 We use `X -> Y` to denote that class `X` inherits from class `Y`, we therefore only include methods and variables from the parent-class (super) unless the child-class (sub) overloads this.
