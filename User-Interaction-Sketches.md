@@ -44,6 +44,23 @@ Tuple$new(1,2,3,4) != Tuple$new(3,1,2,4) # Set$new(1,2,3,4) == Set$new(3,1,2,4)
 ````
 
 ***
+#### Use Case: Constructing FuzzySets and Querying Membership
+***
+**Brief:** Constructing a FuzzySet, inheriting from Set, of ANY type
+
+**Basic flow:**
+  1. Construct a FuzzySet with given elements and membership
+  2. Query inclusion with `support, core, alphaCut`
+
+**Pseudo-code:**
+````R
+f <- FuzzySet$new(c(1,0.1), c(2,0.9), c(3,0), c(4,1)) # FuzzySet with fully, partially and non-included elements
+f$support() # 1,2,4
+f$core() # 4
+f$alphaCut(0.5) # 2, 4
+````
+
+***
 #### Use Case: Constructing Special Sets
 ***
 **Brief:** Constructing one of the implemented special sets
